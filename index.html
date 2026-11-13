@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumit | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a class="logo" href="#home">Sumit<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="small-title">HELLO, I'M</p>
+        <h1>Sumit</h1>
+        <h2>Student & Aspiring Software Developer</h2>
+        <p class="intro">I am a student at Bosscoder School of Technology, learning to build useful applications and solve problems through code.</p>
+        <a class="btn" href="#projects">View My Work</a>
+      </div>
+      <div class="profile-photo">
+        <img src="images/sumit.jpg" alt="Sumit's profile photo">
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="small-title">GET TO KNOW ME</p>
+      <h2>About Me</h2>
+      <p class="section-text">I am currently studying at Bosscoder School of Technology. I have learned HTML, CSS, basic JavaScript, Java for DSA, Python with AI fundamentals, and Git. I enjoy learning by building projects and improving my problem-solving skills. My goal is to become a good software developer and keep creating practical applications.</p>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <p class="small-title">WHAT I USE</p>
+      <h2>My Skills</h2>
+      <div class="skill-list">
+        <span>HTML</span><span>CSS</span><span>JavaScript (Basic)</span>
+        <span>Java</span><span>Data Structures & Algorithms</span>
+        <span>Python</span><span>AI Fundamentals</span><span>Git & GitHub</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="small-title">SOME THINGS I'VE BUILT</p>
+      <h2>My Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Live Streaming Web App</h3>
+          <p>A web application project focused on a live-streaming experience. I built it as a way to practise web development and understand how web apps are put together.</p>
+          <p class="project-tech">HTML · CSS · JavaScript</p>
+          <a href="#" class="project-link">Add project link</a>
+        </article>
+        <article class="project-card">
+          <h3>LogLenx</h3>
+          <p>A project designed to help identify and inspect log lines related to code crashes, making it easier to find useful information when debugging.</p>
+          <p class="project-tech">Python · AI</p>
+          <a href="#" class="project-link">Add project link</a>
+        </article>
+      </div>
+      <p class="hint">Tip: Replace “Add project link” with your GitHub repository URLs.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="small-title">LET'S CONNECT</p>
+      <h2>Contact Me</h2>
+      <p class="section-text">I am open to learning, collaborating, and connecting with other developers.</p>
+      <div class="contact-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:your.email@example.com">Email</a>
+      </div>
+      <p class="hint">Update the GitHub, LinkedIn, and email links with your own details.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Sumit. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
